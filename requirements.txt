@@ -1,0 +1,4 @@
+# No mandatory third-party dependencies for the MVP.
+#
+# Optional on Windows:
+# win10toast==0.9

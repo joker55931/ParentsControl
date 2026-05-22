@@ -1,0 +1,12 @@
+{
+  "telegram_bot_token": "123456:ABCDEF",
+  "telegram_allowed_chat_ids": [123456789],
+  "device_name": "Brother PC",
+  "db_path": "activity.sqlite3",
+  "poll_seconds": 2,
+  "activity_flush_seconds": 60,
+  "telegram_poll_timeout": 20,
+  "report_time": "00:00",
+  "timezone": "Europe/Moscow",
+  "admin_password_hash": ""
+}
